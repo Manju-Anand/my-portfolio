@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, button {
+    font-family: 'Poppins', sans-serif;
+}
+
+.topbar {
+    padding: 10px 20px;
+    /* min-height: 550px; */
+    height: 600px;
+    /* background-image: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)), url("images/manju.png"); */
+    background-image: linear-gradient(to right,
+            rgba(25, 25, 30, 0.65) 0%,
+            rgba(25, 25, 30, 0.65) 50%,
+            rgba(25, 25, 30, 0.65) 100%), url("images/manju.png");
+    background-size: cover;
+    background-position: center top;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+
+}
+
+.logo {
+    padding: 0px;
+}
+
+.logo img {
+    width: 120px;
+    display: block;
+}
+
+.header-right {
+    display: flex;
+    padding-right: 450px;
+    gap: 20px;
+    font-size: 20px;
+}
+
+ul li a {
+    text-decoration: none;
+    /* for removing underscore portion of a tag */
+    color: white;
+}
+
+.menus {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    list-style: none;
+    /* for removing dot spot of li tag */
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+.menus:hover{
+    color:blue;
+}
+.hero {
+    height: 550px;
+    padding-left: 80px;
+    padding-top: 50px;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+
+}
+
+.heading {
+    color: white;
+}
+
+.heading h2 {
+    font-size: 50px;
+    padding: 5px;
+}
+
+.heading h1 {
+    font-size: 100px;
+    padding: 5px;
+}
+
+.heading span {
+    color: #8a2be2;
+}
+
+.heading h3 {
+    padding: 5px;
+}
+
+.heading p {
+    padding: 5px;
+
+}
+
+.heading button {
+    padding: 15px 20px;
+    border-radius: 50px;
+    border-color: none;
+    font-weight: bold;
+}
+
+.works {
+    background-color: blueviolet;
+
+}
+
+.violet {
+    color: blueviolet;
+}
+
+/* ==================skills section=========== */
+.myskills {
+    padding:20px;
+
+    /* min-height: 500px; */
+    background-color: #faf9ff;
+}
+
+/* .myskills p {
+    font-weight: bold;
+} */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    /* padding: 10px; */
+    width: 70%;
+
+}
+
+.cd {
+    text-align: center;
+    /* border-radius: 50%; */
+    /* background-color: rgb(238, 218, 134); */
+}
+
+.cdimg {
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+}
+
+.sphoto {
+    width: 300px;
+    height: 300px;
+}
+
+.sphoto img {
+    width: 350px;
+    height: 350px;
+}
+
+/* ==================about us section ================= */
+.aboutus {
+    padding: 20px;
+
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.psection {
+    width: 70%;
+}
+
+.psection img {
+    width: 750px;
+    height: 550px;
+}
+
+.abt-content h2 {
+    font-size: 30px;
+    padding-bottom: 10px;
+
+}
+
+.abt-content p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+.feature span {
+    color: black;
+    font-weight: bold;
+}
+
+.feature span violet {
+    color: blueviolet;
+    font-size: 50px;
+    font-weight: bold;
+}
+/* ===================project section ----======== */
+.projects-details{
+    padding-top:20px;
+    padding-left: 20px;
+    padding-bottom: 150px;
+}
+.projects-details h2{
+    padding-bottom: 5px;
+}
+
+.projects {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    
+    gap: 25px;
+}
+
+.p-details {
+    /* width: 280px;
+    height: 373px; */
+   
+    border-radius: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.p-details img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   
+    padding-bottom: 10px;
+}
+
+/* =================contact ===================== */
+
+
+
+.contact {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: #faf9ff;
+}
+
+.contact h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+
+
+/*=============== Contact Information ==================*/
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    
+    margin-bottom: 40px;
+}
+
+.cinfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.cinfo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(128, 96, 217, 0.15);
+}
+
+.cinfo img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.cinfo p {
+    font-size: 14px;
+    color: #444;
+    
+}
+
+
+
